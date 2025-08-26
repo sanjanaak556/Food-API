@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "name": "Pasta Item 1",
+    "slug": "pasta-item-1",
+    "categoryId": 3,
+    "price": 351,
+    "rating": 4.2,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 15,
+    "img": "https://picsum.photos/seed/pasta1/600",
+    "desc": "Delicious Pasta special number 1.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 3
+  },
+  {
+    "id": 2,
+    "name": "Desserts Item 2",
+    "slug": "desserts-item-2",
+    "categoryId": 5,
+    "price": 122,
+    "rating": 4.9,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 14,
+    "img": "https://picsum.photos/seed/desserts2/600",
+    "desc": "Delicious Desserts special number 2.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 0
+  },
+  {
+    "id": 3,
+    "name": "Desserts Item 3",
+    "slug": "desserts-item-3",
+    "categoryId": 5,
+    "price": 222,
+    "rating": 4.5,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 9,
+    "img": "https://picsum.photos/seed/desserts3/600",
+    "desc": "Delicious Desserts special number 3.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 0
+  },
+  {
+    "id": 4,
+    "name": "Desserts Item 4",
+    "slug": "desserts-item-4",
+    "categoryId": 5,
+    "price": 492,
+    "rating": 4.5,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 23,
+    "img": "https://picsum.photos/seed/desserts4/600",
+    "desc": "Delicious Desserts special number 4.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 2
+  },
+  {
+    "id": 5,
+    "name": "Burger Item 5",
+    "slug": "burger-item-5",
+    "categoryId": 2,
+    "price": 179,
+    "rating": 4.9,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 7,
+    "img": "https://picsum.photos/seed/burger5/600",
+    "desc": "Delicious Burger special number 5.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 1
+  },
+  {
+    "id": 6,
+    "name": "Desserts Item 6",
+    "slug": "desserts-item-6",
+    "categoryId": 5,
+    "price": 207,
+    "rating": 4.5,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 19,
+    "img": "https://picsum.photos/seed/desserts6/600",
+    "desc": "Delicious Desserts special number 6.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 7,
+    "name": "Desserts Item 7",
+    "slug": "desserts-item-7",
+    "categoryId": 5,
+    "price": 389,
+    "rating": 4.3,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 7,
+    "img": "https://picsum.photos/seed/desserts7/600",
+    "desc": "Delicious Desserts special number 7.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 1
+  },
+  {
+    "id": 8,
+    "name": "Burger Item 8",
+    "slug": "burger-item-8",
+    "categoryId": 2,
+    "price": 114,
+    "rating": 4.7,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 10,
+    "img": "https://picsum.photos/seed/burger8/600",
+    "desc": "Delicious Burger special number 8.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 3
+  },
+  {
+    "id": 9,
+    "name": "Burger Item 9",
+    "slug": "burger-item-9",
+    "categoryId": 2,
+    "price": 203,
+    "rating": 4.5,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 20,
+    "img": "https://picsum.photos/seed/burger9/600",
+    "desc": "Delicious Burger special number 9.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 10,
+    "name": "Drinks Item 10",
+    "slug": "drinks-item-10",
+    "categoryId": 4,
+    "price": 535,
+    "rating": 4.7,
+    "tags": [
+      "refreshing",
+      "cold"
+    ],
+    "stock": 9,
+    "img": "https://picsum.photos/seed/drinks10/600",
+    "desc": "Delicious Drinks special number 10.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 2
+  },
+  {
+    "id": 11,
+    "name": "Pizza Item 11",
+    "slug": "pizza-item-11",
+    "categoryId": 1,
+    "price": 347,
+    "rating": 3.7,
+    "tags": [
+      "cheesy",
+      "classic"
+    ],
+    "stock": 27,
+    "img": "https://picsum.photos/seed/pizza11/600",
+    "desc": "Delicious Pizza special number 11.",
+    "veg": true,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 12,
+    "name": "Burger Item 12",
+    "slug": "burger-item-12",
+    "categoryId": 2,
+    "price": 509,
+    "rating": 4.9,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 19,
+    "img": "https://picsum.photos/seed/burger12/600",
+    "desc": "Delicious Burger special number 12.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 2
+  },
+  {
+    "id": 13,
+    "name": "Pasta Item 13",
+    "slug": "pasta-item-13",
+    "categoryId": 3,
+    "price": 187,
+    "rating": 3.6,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 30,
+    "img": "https://picsum.photos/seed/pasta13/600",
+    "desc": "Delicious Pasta special number 13.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 3
+  },
+  {
+    "id": 14,
+    "name": "Pasta Item 14",
+    "slug": "pasta-item-14",
+    "categoryId": 3,
+    "price": 194,
+    "rating": 4.6,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 23,
+    "img": "https://picsum.photos/seed/pasta14/600",
+    "desc": "Delicious Pasta special number 14.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 2
+  },
+  {
+    "id": 15,
+    "name": "Burger Item 15",
+    "slug": "burger-item-15",
+    "categoryId": 2,
+    "price": 297,
+    "rating": 4.2,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 17,
+    "img": "https://picsum.photos/seed/burger15/600",
+    "desc": "Delicious Burger special number 15.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 3
+  },
+  {
+    "id": 16,
+    "name": "Burger Item 16",
+    "slug": "burger-item-16",
+    "categoryId": 2,
+    "price": 364,
+    "rating": 4.7,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 24,
+    "img": "https://picsum.photos/seed/burger16/600",
+    "desc": "Delicious Burger special number 16.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 1
+  },
+  {
+    "id": 17,
+    "name": "Pizza Item 17",
+    "slug": "pizza-item-17",
+    "categoryId": 1,
+    "price": 233,
+    "rating": 4.2,
+    "tags": [
+      "cheesy",
+      "classic"
+    ],
+    "stock": 24,
+    "img": "https://picsum.photos/seed/pizza17/600",
+    "desc": "Delicious Pizza special number 17.",
+    "veg": true,
+    "bestseller": false,
+    "spicyLevel": 1
+  },
+  {
+    "id": 18,
+    "name": "Pasta Item 18",
+    "slug": "pasta-item-18",
+    "categoryId": 3,
+    "price": 268,
+    "rating": 4.2,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 30,
+    "img": "https://picsum.photos/seed/pasta18/600",
+    "desc": "Delicious Pasta special number 18.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 3
+  },
+  {
+    "id": 19,
+    "name": "Pasta Item 19",
+    "slug": "pasta-item-19",
+    "categoryId": 3,
+    "price": 526,
+    "rating": 3.9,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 13,
+    "img": "https://picsum.photos/seed/pasta19/600",
+    "desc": "Delicious Pasta special number 19.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 0
+  },
+  {
+    "id": 20,
+    "name": "Pasta Item 20",
+    "slug": "pasta-item-20",
+    "categoryId": 3,
+    "price": 516,
+    "rating": 3.6,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 24,
+    "img": "https://picsum.photos/seed/pasta20/600",
+    "desc": "Delicious Pasta special number 20.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 0
+  },
+  {
+    "id": 21,
+    "name": "Desserts Item 21",
+    "slug": "desserts-item-21",
+    "categoryId": 5,
+    "price": 562,
+    "rating": 4.2,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 14,
+    "img": "https://picsum.photos/seed/desserts21/600",
+    "desc": "Delicious Desserts special number 21.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 3
+  },
+  {
+    "id": 22,
+    "name": "Pizza Item 22",
+    "slug": "pizza-item-22",
+    "categoryId": 1,
+    "price": 551,
+    "rating": 3.7,
+    "tags": [
+      "cheesy",
+      "classic"
+    ],
+    "stock": 18,
+    "img": "https://picsum.photos/seed/pizza22/600",
+    "desc": "Delicious Pizza special number 22.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 2
+  },
+  {
+    "id": 23,
+    "name": "Burger Item 23",
+    "slug": "burger-item-23",
+    "categoryId": 2,
+    "price": 233,
+    "rating": 3.6,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 15,
+    "img": "https://picsum.photos/seed/burger23/600",
+    "desc": "Delicious Burger special number 23.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 1
+  },
+  {
+    "id": 24,
+    "name": "Pasta Item 24",
+    "slug": "pasta-item-24",
+    "categoryId": 3,
+    "price": 467,
+    "rating": 3.7,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 11,
+    "img": "https://picsum.photos/seed/pasta24/600",
+    "desc": "Delicious Pasta special number 24.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 25,
+    "name": "Burger Item 25",
+    "slug": "burger-item-25",
+    "categoryId": 2,
+    "price": 530,
+    "rating": 4.1,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 5,
+    "img": "https://picsum.photos/seed/burger25/600",
+    "desc": "Delicious Burger special number 25.",
+    "veg": true,
+    "bestseller": false,
+    "spicyLevel": 2
+  },
+  {
+    "id": 26,
+    "name": "Desserts Item 26",
+    "slug": "desserts-item-26",
+    "categoryId": 5,
+    "price": 320,
+    "rating": 4.4,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 11,
+    "img": "https://picsum.photos/seed/desserts26/600",
+    "desc": "Delicious Desserts special number 26.",
+    "veg": true,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 27,
+    "name": "Drinks Item 27",
+    "slug": "drinks-item-27",
+    "categoryId": 4,
+    "price": 176,
+    "rating": 3.9,
+    "tags": [
+      "refreshing",
+      "cold"
+    ],
+    "stock": 9,
+    "img": "https://picsum.photos/seed/drinks27/600",
+    "desc": "Delicious Drinks special number 27.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 0
+  },
+  {
+    "id": 28,
+    "name": "Drinks Item 28",
+    "slug": "drinks-item-28",
+    "categoryId": 4,
+    "price": 379,
+    "rating": 4.7,
+    "tags": [
+      "refreshing",
+      "cold"
+    ],
+    "stock": 6,
+    "img": "https://picsum.photos/seed/drinks28/600",
+    "desc": "Delicious Drinks special number 28.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 1
+  },
+  {
+    "id": 29,
+    "name": "Desserts Item 29",
+    "slug": "desserts-item-29",
+    "categoryId": 5,
+    "price": 246,
+    "rating": 4.4,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 22,
+    "img": "https://picsum.photos/seed/desserts29/600",
+    "desc": "Delicious Desserts special number 29.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 2
+  },
+  {
+    "id": 30,
+    "name": "Pasta Item 30",
+    "slug": "pasta-item-30",
+    "categoryId": 3,
+    "price": 459,
+    "rating": 3.8,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 8,
+    "img": "https://picsum.photos/seed/pasta30/600",
+    "desc": "Delicious Pasta special number 30.",
+    "veg": true,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 31,
+    "name": "Burger Item 31",
+    "slug": "burger-item-31",
+    "categoryId": 2,
+    "price": 333,
+    "rating": 3.7,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 27,
+    "img": "https://picsum.photos/seed/burger31/600",
+    "desc": "Delicious Burger special number 31.",
+    "veg": true,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 32,
+    "name": "Drinks Item 32",
+    "slug": "drinks-item-32",
+    "categoryId": 4,
+    "price": 133,
+    "rating": 3.5,
+    "tags": [
+      "refreshing",
+      "cold"
+    ],
+    "stock": 12,
+    "img": "https://picsum.photos/seed/drinks32/600",
+    "desc": "Delicious Drinks special number 32.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 0
+  },
+  {
+    "id": 33,
+    "name": "Drinks Item 33",
+    "slug": "drinks-item-33",
+    "categoryId": 4,
+    "price": 232,
+    "rating": 4.3,
+    "tags": [
+      "refreshing",
+      "cold"
+    ],
+    "stock": 28,
+    "img": "https://picsum.photos/seed/drinks33/600",
+    "desc": "Delicious Drinks special number 33.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 1
+  },
+  {
+    "id": 34,
+    "name": "Burger Item 34",
+    "slug": "burger-item-34",
+    "categoryId": 2,
+    "price": 453,
+    "rating": 4.5,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 16,
+    "img": "https://picsum.photos/seed/burger34/600",
+    "desc": "Delicious Burger special number 34.",
+    "veg": true,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 35,
+    "name": "Drinks Item 35",
+    "slug": "drinks-item-35",
+    "categoryId": 4,
+    "price": 505,
+    "rating": 3.8,
+    "tags": [
+      "refreshing",
+      "cold"
+    ],
+    "stock": 21,
+    "img": "https://picsum.photos/seed/drinks35/600",
+    "desc": "Delicious Drinks special number 35.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 3
+  },
+  {
+    "id": 36,
+    "name": "Pasta Item 36",
+    "slug": "pasta-item-36",
+    "categoryId": 3,
+    "price": 253,
+    "rating": 3.7,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 28,
+    "img": "https://picsum.photos/seed/pasta36/600",
+    "desc": "Delicious Pasta special number 36.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 0
+  },
+  {
+    "id": 37,
+    "name": "Drinks Item 37",
+    "slug": "drinks-item-37",
+    "categoryId": 4,
+    "price": 167,
+    "rating": 4.0,
+    "tags": [
+      "refreshing",
+      "cold"
+    ],
+    "stock": 17,
+    "img": "https://picsum.photos/seed/drinks37/600",
+    "desc": "Delicious Drinks special number 37.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 1
+  },
+  {
+    "id": 38,
+    "name": "Pasta Item 38",
+    "slug": "pasta-item-38",
+    "categoryId": 3,
+    "price": 202,
+    "rating": 4.8,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 11,
+    "img": "https://picsum.photos/seed/pasta38/600",
+    "desc": "Delicious Pasta special number 38.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 0
+  },
+  {
+    "id": 39,
+    "name": "Burger Item 39",
+    "slug": "burger-item-39",
+    "categoryId": 2,
+    "price": 321,
+    "rating": 4.6,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 24,
+    "img": "https://picsum.photos/seed/burger39/600",
+    "desc": "Delicious Burger special number 39.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 2
+  },
+  {
+    "id": 40,
+    "name": "Pizza Item 40",
+    "slug": "pizza-item-40",
+    "categoryId": 1,
+    "price": 216,
+    "rating": 3.7,
+    "tags": [
+      "cheesy",
+      "classic"
+    ],
+    "stock": 27,
+    "img": "https://picsum.photos/seed/pizza40/600",
+    "desc": "Delicious Pizza special number 40.",
+    "veg": false,
+    "bestseller": true,
+    "spicyLevel": 2
+  },
+  {
+    "id": 41,
+    "name": "Burger Item 41",
+    "slug": "burger-item-41",
+    "categoryId": 2,
+    "price": 368,
+    "rating": 5.0,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 11,
+    "img": "https://picsum.photos/seed/burger41/600",
+    "desc": "Delicious Burger special number 41.",
+    "veg": true,
+    "bestseller": false,
+    "spicyLevel": 2
+  },
+  {
+    "id": 42,
+    "name": "Pizza Item 42",
+    "slug": "pizza-item-42",
+    "categoryId": 1,
+    "price": 103,
+    "rating": 4.8,
+    "tags": [
+      "cheesy",
+      "classic"
+    ],
+    "stock": 27,
+    "img": "https://picsum.photos/seed/pizza42/600",
+    "desc": "Delicious Pizza special number 42.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 1
+  },
+  {
+    "id": 43,
+    "name": "Desserts Item 43",
+    "slug": "desserts-item-43",
+    "categoryId": 5,
+    "price": 381,
+    "rating": 4.2,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 24,
+    "img": "https://picsum.photos/seed/desserts43/600",
+    "desc": "Delicious Desserts special number 43.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 3
+  },
+  {
+    "id": 44,
+    "name": "Pasta Item 44",
+    "slug": "pasta-item-44",
+    "categoryId": 3,
+    "price": 238,
+    "rating": 3.7,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 6,
+    "img": "https://picsum.photos/seed/pasta44/600",
+    "desc": "Delicious Pasta special number 44.",
+    "veg": true,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 45,
+    "name": "Pasta Item 45",
+    "slug": "pasta-item-45",
+    "categoryId": 3,
+    "price": 136,
+    "rating": 4.0,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 8,
+    "img": "https://picsum.photos/seed/pasta45/600",
+    "desc": "Delicious Pasta special number 45.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 2
+  },
+  {
+    "id": 46,
+    "name": "Pizza Item 46",
+    "slug": "pizza-item-46",
+    "categoryId": 1,
+    "price": 315,
+    "rating": 3.9,
+    "tags": [
+      "cheesy",
+      "classic"
+    ],
+    "stock": 21,
+    "img": "https://picsum.photos/seed/pizza46/600",
+    "desc": "Delicious Pizza special number 46.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 47,
+    "name": "Pasta Item 47",
+    "slug": "pasta-item-47",
+    "categoryId": 3,
+    "price": 100,
+    "rating": 3.6,
+    "tags": [
+      "creamy",
+      "italian"
+    ],
+    "stock": 20,
+    "img": "https://picsum.photos/seed/pasta47/600",
+    "desc": "Delicious Pasta special number 47.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 0
+  },
+  {
+    "id": 48,
+    "name": "Burger Item 48",
+    "slug": "burger-item-48",
+    "categoryId": 2,
+    "price": 233,
+    "rating": 4.1,
+    "tags": [
+      "spicy",
+      "meaty"
+    ],
+    "stock": 20,
+    "img": "https://picsum.photos/seed/burger48/600",
+    "desc": "Delicious Burger special number 48.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 2
+  },
+  {
+    "id": 49,
+    "name": "Pizza Item 49",
+    "slug": "pizza-item-49",
+    "categoryId": 1,
+    "price": 587,
+    "rating": 4.7,
+    "tags": [
+      "cheesy",
+      "classic"
+    ],
+    "stock": 12,
+    "img": "https://picsum.photos/seed/pizza49/600",
+    "desc": "Delicious Pizza special number 49.",
+    "veg": true,
+    "bestseller": true,
+    "spicyLevel": 2
+  },
+  {
+    "id": 50,
+    "name": "Desserts Item 50",
+    "slug": "desserts-item-50",
+    "categoryId": 5,
+    "price": 284,
+    "rating": 3.7,
+    "tags": [
+      "sweet",
+      "chocolate"
+    ],
+    "stock": 14,
+    "img": "https://picsum.photos/seed/desserts50/600",
+    "desc": "Delicious Desserts special number 50.",
+    "veg": false,
+    "bestseller": false,
+    "spicyLevel": 1
+  }
+]
